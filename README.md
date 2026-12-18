@@ -110,11 +110,6 @@ An intelligent application designed to automate attendance management.
   <img src="https://streak-stats.demolab.com?user=Varshita-VA&theme=tokyonight&hide_border=true" />
 </p>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Varshita-VA&theme=github-compact" alt="Contribution Graph"/>
-</p>
 
 ---
 ## 🐍 Contribution Snake
