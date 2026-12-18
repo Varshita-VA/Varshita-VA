@@ -112,7 +112,9 @@ An intelligent application designed to automate attendance management.
 
 ## 📈 Contribution Activity
 
-[![Varshita's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Varshita-VA&theme=tokyo-night&hide_border=true)](https://github.com/Varshita-VA)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Varshita-VA&theme=github-compact" alt="Contribution Graph"/>
+</p>
 
 ---
 ## 🐍 Contribution Snake
