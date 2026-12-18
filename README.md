@@ -117,6 +117,15 @@ An intelligent application designed to automate attendance management.
 </p>
 
 ---
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Varshita-VA/Varshita-VA/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Varshita-VA/Varshita-VA/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Varshita-VA/Varshita-VA/output/github-snake.svg">
+  </picture>
+</p>
 
 ## 🤝 Connect With Me
 
